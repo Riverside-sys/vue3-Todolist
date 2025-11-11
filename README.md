@@ -39,10 +39,4 @@ json-server --watch data/db.json --port 3000
 ```
 然后将接口地址替换为 `http://localhost:3000/tasks`
 
-## 效果展示
-![image-20251111171936156](C:\Users\WangSuwei\AppData\Roaming\Typora\typora-user-images\image-20251111171936156.png)
-
-
-
-
 
